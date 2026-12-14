@@ -21,8 +21,8 @@
 | Étudiant 2 : nom, prénom |RAKOTOARIDERA Andraina|
 | Étudiant 2 : numéro étudiant | ETU004838|
 | Étudiant 2 : user Git | arydera|
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL |
+| Lien du dépôt Git | https://github.com/olix-ui/ExamDec2026.git|
 | Date de dernière mise à jour | |
 
 ## Avancement global
@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
+| [x] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
