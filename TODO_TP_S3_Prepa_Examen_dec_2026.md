@@ -15,12 +15,12 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
+| Étudiant 1 : nom, prénom |RAMAROLAHY Olivatina Fanantenana |
+| Étudiant 1 : numéro étudiant | ETU004810|
+| Étudiant 1 : user Git | olix-ui|
+| Étudiant 2 : nom, prénom |RAKOTOARIDERA Andraina|
+| Étudiant 2 : numéro étudiant | ETU004838|
+| Étudiant 2 : user Git | arydera|
 | SGBD choisi (MySQL ou PostgreSQL) | |
 | Lien du dépôt Git | |
 | Date de dernière mise à jour | |
