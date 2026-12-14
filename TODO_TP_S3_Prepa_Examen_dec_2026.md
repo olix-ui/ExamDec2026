@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [x] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Andraina | fini | |
+| [x] | Modèle conceptuel de données (MCD) dessiné |Olivatina| fini | |
+| [x] | Modèle logique de données (MLD) rédigé |Olivatina | fini | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Andraina| fini | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) |Andraina | fini | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |Andraina | fini | |
+| [x] | Table des pannes de moto (date de début, date de fin) | Andraina| fini | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |Andraina | fini | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
