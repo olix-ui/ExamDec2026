@@ -56,7 +56,11 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
+<<<<<<< HEAD
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+=======
+| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | ETU004810 | fini | |
+>>>>>>> 3b1b9b9c383e85e394c35e97d126fa5510b8904d
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
